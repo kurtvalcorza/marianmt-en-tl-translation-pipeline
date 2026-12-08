@@ -96,9 +96,9 @@ Before changing the registry status from `Candidate` to `Release-grade`:
    `MY_CHANGED = ''`);
 4. verify that Section 1 reports `NOTEBOOK_SOURCE.repository_revision` equal to the revision recorded in
    `metadata.dimer.generated_from` and that the installed core package versions equal the inline `PINS`
-   (= `pyproject.toml`): `torch==2.14.0`, `transformers==4.57.6`, `tokenizers==0.22.2`, `sentencepiece==0.2.2`,
-   `huggingface-hub==0.36.2`, `safetensors==0.8.0`, `numpy==2.5.3`, installed by the Section 1 kernel cell into the
-   isolated environment (managed CPython 3.12.12, 48 hash-locked packages from `tutorials/requirements-colab.lock.txt`)
+   (= `pyproject.toml`): `torch==2.14.0`, `transformers==5.20.2`, `tokenizers==0.23.3`, `sentencepiece==0.2.2`,
+   `huggingface-hub==1.32.0`, `safetensors==0.8.0`, `numpy==2.5.3`, installed by the Section 1 kernel cell into the
+   isolated environment (managed CPython 3.12.12, 61 hash-locked packages from `tutorials/requirements-colab.lock.txt`)
    with nothing installed into the kernel, and that the whole run completes in one pass with no restart (RUN10);
 5. verify every default-path stage completes:
    - pinned runtime installed from the inline `PINS` with no GitHub access;
